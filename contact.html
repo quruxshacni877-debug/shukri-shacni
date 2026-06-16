@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Tech Solutions</title>
+    <link rel="stylesheet" href="./css/style.CSS">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="team.html">Our Team</a>
+        <a href="register.html">Register</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <div class="container">
+        <h2>Account Registration</h2>
+        <p>Please complete the application form fields below to register an account profile on our active service database platforms.</p>
+        
+        <form action="#" method="POST">
+            <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="example@domain.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="Create a secure password" required>
+            </div>
+
+            <div class="form-group">
+                <label for="account-type">Account Membership Type</label>
+                <select id="account-type" name="account-type">
+                    <option value="standard">Standard Client Account</option>
+                    <option value="premium">Premium Business Account</option>
+                    <option value="developer">Developer Partner Account</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Preferred Contact Mode</label>
+                <div class="radio-group">
+                    <input type="radio" id="mode-email" name="contact-mode" value="email" checked>
+                    <label for="mode-email">Email Notifications</label>
+                    
+                    <input type="radio" id="mode-phone" name="contact-mode" value="phone">
+                    <label for="mode-phone">Phone Calls</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I explicitly read and accept the system data usage privacy policies.</label>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-submit">Submit Registration</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 NextGen Tech Solutions. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
